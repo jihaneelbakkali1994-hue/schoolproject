@@ -38,12 +38,12 @@ export function HeroSection() {
         </div>
         <div className="relative min-h-[340px] overflow-hidden rounded-2xl bg-[#fce0bc] shadow-[0_24px_70px_rgba(67,33,40,.18)] sm:min-h-[440px] lg:min-h-[500px]">
           <Image
-            src="/images/school-life.jpg"
-            alt="Des enfants jouent ensemble en plein air dans le parc de l’école"
+            src="/images/school-hero.webp"
+            alt="Des élèves de Oakridge rêvent à leurs métiers d’avenir"
             fill
             priority
             sizes="(max-width: 1024px) 100vw, 58vw"
-            className="object-cover object-center"
+            className="object-cover object-[center_68%]"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#432128]/45 via-transparent to-transparent" />
           <div className="absolute bottom-5 left-5 right-5 flex items-end justify-between gap-4 text-white sm:bottom-7 sm:left-7 sm:right-7">
